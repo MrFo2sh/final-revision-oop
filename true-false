@@ -1,0 +1,60 @@
+A) Final class can be extended, and final method cannot be overridden.
+B) A static method cannot be overridden.
+C) A private data in a public class can be accessed by its subclasses, even if the subclasses are in a different package.
+D) An interface is for declaring common behavior for classes (including unrelated classes).
+E) An interface cannot be instantiated using the new operator, but you can still define its constructors.
+F) Abstract class can implement an interface while interface cannot extend an abstract class.
+G) A class can extends only one class while implements several classes.
+H) In Java, an abstract class can contain non-abstract methods.
+I) In Java, the StringBuilder class is immutable, similar to the String class.
+J) An arithmetic exception is thrown if you access an object through a reference variable before an object is assigned to it.
+
+Question Three (10 Points)
+
+Put (√) or (X) for each of the following sentences and correct any mistake:
+
+1) Final class cannot be extended, and final method cannot be overridden.
+
+2) You can use the protected modifier to prevent the data and methods from being accessed by subclasses.
+
+3) An instance variable is a variable shared by all instances of the same class.
+
+4) You can override a static method defined in a superclass.
+
+5) Given the code:
+   String s = "a+b;-c".replaceAll("[+-;]", "OOP");
+   The value of the string s after the given code execution is: "abOOPOOPc".
+
+6) Given the string "Object Oriented Programming", the expression
+   "Object Oriented Programming".matches("Programming.*") is true.
+
+7) A class can extend to multiple classes and implement only one interface.
+
+8) Overloading means to provide a new implementation for a method in the subclass.
+
+9) Polymorphism means that a variable of a supertype can refer to a subtype object.
+
+10) The keyword "this" refers to the superclass and can be used to invoke the superclass’s methods and constructors.
+
+
+Put (√) or (X) for each of the following statements. Correct the wrong one:
+
+A) A constructor can be inherited from a superclass.
+
+B) Polymorphism allows objects to take on multiple forms at runtime.
+
+C) In Java, all exceptions are checked exceptions.
+
+D) An abstract class cannot have a constructor.
+
+E) The super keyword in Java is used to access a parent class’s methods and constructors.
+
+F) A try block must always be followed by at least one catch block.
+
+G) A static block in Java is executed before the main method.
+
+H) The default keyword in Java is used to specify default access modifiers for methods and variables.
+
+I) In Java, the StringBuilder class is immutable, similar to the String class.
+
+J) The keyword final can be applied to classes, methods, and variables.

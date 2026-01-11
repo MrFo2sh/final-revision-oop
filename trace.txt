@@ -1,0 +1,1 @@
+A) Exception caught: cannot deposit a negative amount
